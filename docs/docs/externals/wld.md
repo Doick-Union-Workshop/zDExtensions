@@ -1,10 +1,11 @@
 # WLD – world manipulation functions
 
-The insert functions create new objects of the named engine class. They do not clone existing objects or configure a visual, inventory, or interaction state. `vobName` becomes the new object name (converted to uppercase). Set a visual separately with `zDExt_Vob_SetVisual`. The point-based variants do nothing when the target point is missing.
+The insert functions create new objects of the named engine class. They do not clone existing objects or configure a visual, inventory, or interaction state. `vobName` becomes the new object name (converted to uppercase). Set a visual separately with [`zDExt_Vob_SetVisual`][zdext_vob_setvisual]. The point-based variants do nothing when the target point is missing.
 
 ## zDExt_Wld_InsertVob
 
 Inserts a vob into the world at the position of a given waypoint, freepoint, or another vob.
+For explicit coordinates, use [`zDExt_Wld_InsertVobPos`][zdext_wld_insertvobpos].
 
 ```dae
 func void zDExt_Wld_InsertVob(var string vobName, var string pointName) {};
@@ -110,6 +111,7 @@ zDExt_Wld_InsertMobBed("BOSPER_BED", "NW_CITY_BOSPER_HOUSE_BED");
 ## zDExt_Wld_InsertVobPos
 
 Inserts a vob into the world at exact coordinates.
+To use a waypoint, freepoint, or another vob as the position, see [`zDExt_Wld_InsertVob`][zdext_wld_insertvob].
 
 ```dae
 func void zDExt_Wld_InsertVobPos(var string vobName, var float posX, var float posY, var float posZ) {};

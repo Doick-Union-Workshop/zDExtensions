@@ -8,6 +8,8 @@ The function runs after the engine evaluates damage conditions, including damage
 - `target` – NPC receiving the damage
 - `return` – `FALSE` (zero) to replace the dead state with unconsciousness; `TRUE` (nonzero) to keep the engine result. A failed script call keeps the engine result and logs the failure.
 
+## zDExt_Npc_CanKill { #zDExt_Npc_CanKill }
+
 ```dae title="Example usage"
 func int zDExt_Npc_CanKill(var C_NPC attacker, var C_NPC target)
 {

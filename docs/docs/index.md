@@ -10,8 +10,8 @@ zDExtensions aims to support the Gothic modding community by delivering reliable
 
 zDExtensions is divided into two main modules:
 
-- **Externals** – additional API functions for the Gothic engine, allowing modders to directly interact with game systems and extend their behavior.  
-- **Hooks** – event-based extensions that let you override or expand vanilla mechanics by injecting custom logic at specific points in the engine.  
+- **[Externals](externals/index.md)** – additional API functions for the Gothic engine, allowing modders to directly interact with game systems and extend their behavior.
+- **[Hooks](hooks/index.md)** – event-based extensions that let you override or expand vanilla mechanics by injecting custom logic at specific points in the engine.
 
 ## Authors
 

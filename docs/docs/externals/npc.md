@@ -3,6 +3,7 @@
 ## zDExt_Npc_GetRoutineFuncName
 
 Gets the function name of the NPC's current routine (e.g. `RTN_PRESTART_100`).
+For the short routine name, use [`zDExt_Npc_GetRoutineName`][zdext_npc_getroutinename].
 
 ```dae
 func string zDExt_Npc_GetRoutineFuncName(var C_NPC npc) {};
@@ -21,6 +22,7 @@ if (Hlp_StrCmp(zDExt_Npc_GetRoutineFuncName(self), "RTN_PreStart_100"))
 ## zDExt_Npc_GetRoutineName
 
 Gets the name of the NPC's current routine (e.g. `PRESTART`).
+For the full routine function name, use [`zDExt_Npc_GetRoutineFuncName`][zdext_npc_getroutinefuncname].
 
 ```dae
 func string zDExt_Npc_GetRoutineName(var C_NPC npc) {};

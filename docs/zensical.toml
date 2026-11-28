@@ -17,7 +17,7 @@ site_name = "zDExtensions Docs"
 # meaningful description of the site content for use by search engines.
 #
 # Read more: https://zensical.org/docs/setup/basics/#site_description
-site_description = "A new project generated from the default template project."
+site_description = "Daedalus externals and hooks for Gothic modding with zDExtensions."
 
 # The site_author attribute. This is used in the HTML head element.
 #
@@ -31,6 +31,7 @@ site_url = "https://doick-union-workshop.github.io/zDExtensions/"
 
 repo_url = "https://github.com/Doick-Union-Workshop/zDExtensions"
 repo_name = "zDExtensions"
+edit_uri = "edit/main/docs/docs/"
 
 # The copyright notice appears in the page footer and can contain an HTML
 # fragment.
@@ -50,6 +51,7 @@ Copyright &copy; 2026 Doick
 nav = [
   { "Home" = "index.md" },
   { "Externals" = [
+    "externals/index.md",
     { "AI functions" = "externals/ai.md" },
     { "HLP functions" = "externals/hlp.md" },
     { "Log functions" = "externals/log.md" },
@@ -63,7 +65,7 @@ nav = [
     { "Utility functions" = "externals/utils.md" }
   ]},
   { "Hooks" = [
-    { "Hooks API" = "hooks/hooks_api.md" },
+    { "Hooks API" = "hooks/index.md" },
     { "Save game menu" = "hooks/menu_savegame.md" },
     { "Status menu" = "hooks/menu_status.md" },
     { "Dropping items by NPCs" = "hooks/player_drop_item.md" },
@@ -147,7 +149,7 @@ features = [
     # will generate an edit button for the page. This works for common
     # repository hosting services.
     # https://zensical.org/docs/setup/repository/#content-actions
-    #"content.action.edit",
+    "content.action.edit",
 
     # If you have a repository configured and turn on this feature, Zensical
     # will generate a button that allows the user to view the Markdown
@@ -332,6 +334,8 @@ accent = "amber"
 [[project.extra.social]]
 icon = "fontawesome/brands/github"
 link = "https://github.com/Doick-Union-Workshop/zDExtensions"
+
+[project.plugins.autorefs]
 
 # ----------------------------------------------------------------------------
 # Markdown extensions

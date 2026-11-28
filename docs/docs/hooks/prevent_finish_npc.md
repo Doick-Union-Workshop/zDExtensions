@@ -12,6 +12,8 @@ To control finishing behavior, define the following Daedalus function: `zDExt_Np
 - `target` – NPC being finished
 - `return` – `FALSE` (zero) to block the action; `TRUE` (nonzero) to allow it. If the script call fails, the action is allowed and the failure is logged.
 
+## zDExt_Npc_CanFinishAttack { #zDExt_Npc_CanFinishAttack }
+
 ```dae title="Example usage"
 func int zDExt_Npc_CanFinishAttack(var C_NPC attacker, var C_NPC target)
 {
